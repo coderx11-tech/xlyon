@@ -1,0 +1,6 @@
+import numpy as np
+def add_and_sum(arr: list) -> int:
+    arr2 = [x+1 for x in arr]
+    return np.sum(arr2)
+
+print(add_and_sum([1,2,3]))
